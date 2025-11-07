@@ -1,0 +1,10 @@
+ul{
+    display: flex;
+    justify-content: space-evenly;
+    padding-right: 10px;
+    background-color: antiquewhite;
+}
+
+.active-link{
+    background-color: blue;
+}
